@@ -4,7 +4,7 @@ A minimal dark theme designed to create a cleaner, more comfortable reading and 
 
 ## Preview
 
-A dark interface built around a nearly black background, subtle gray typography and softly rounded elements. The design keeps visual distractions to a minimum while maintaining a consistent appearance across AO3.
+<img width="480" height="697" alt="Screenshot 2026-12-06 at 19 42 41" src="https://github.com/user-attachments/assets/d19bbdda-01f7-4a85-8dcf-18324da43f23" />
 
 ## Features
 
