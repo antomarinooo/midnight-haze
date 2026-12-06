@@ -1,4 +1,4 @@
-# AO3 — Minimal Dark Skin
+# AO3 — Midnight Haze AO3 Skin
 
 A minimal dark theme designed to create a cleaner, more comfortable reading and browsing experience.
 
