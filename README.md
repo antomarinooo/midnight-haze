@@ -4,7 +4,7 @@ A minimal dark theme designed to create a cleaner, more comfortable reading and 
 
 ## Preview
 
-<img width="480" height="697" alt="Screenshot 2026-12-06 at 19 42 41" src="https://github.com/user-attachments/assets/d19bbdda-01f7-4a85-8dcf-18324da43f23" />
+<img width="480" height="697" alt="Screenshot 2026-12-06 at 19 42 41" src="https://github.com/user-attachments/assets/12446998-a108-4bde-b34f-61ad32efd510" />
 
 ## Features
 
