@@ -1,6 +1,6 @@
 # AO3 — Minimal Dark Skin
 
-A minimal dark theme for [Archive of Our Own (AO3)](https://archiveofourown.org/), designed to create a cleaner, more comfortable reading and browsing experience.
+A minimal dark theme designed to create a cleaner, more comfortable reading and browsing experience.
 
 ## Preview
 
